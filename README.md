@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm _Neel_, a DevOps/Cloud Engineer based in United States.
+I'm **Neel**, a DevOps/Cloud Engineer based in United States.
 
 I mostly work on infrastructure stuff -- AWS, Azure, Kubernetes, Terraform, and CI/CD pipelines.
 
