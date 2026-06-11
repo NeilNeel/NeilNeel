@@ -1,16 +1,30 @@
 ## Hi there 👋
 
-<!--
-**NeilNeel/NeilNeel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm _Neel_, a DevOps/Cloud Engineer based in United States.
 
-Here are some ideas to get you started:
+I mostly work on infrastructure stuff -- AWS, Azure, Kubernetes, Terraform, and CI/CD pipelines.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I also use GitHub Actions and ArgoCD when I want things to be a bit more GitOps-flavored.
+
+This is a fresh profile where I'll be uploading cloud projects and experiments I'm currently working on. Everything here is built from scratch, no copy-paste templates.
+
+---
+
+## Tools & Tech
+
+- Cloud: AWS, Azure, DigitalOcean
+- Containerization: Docker, Kubernetes, ECS, EKS
+- CI/CD: Jenkins, GitLab CI/CD, GitHub Actions
+- Configuration Management: Ansible
+- IaC: Terraform
+- Monitoring: Prometheus, Grafana
+- Scripting: Bash, Python
+- Version Control: Git, GitHub, GitLab
+
+---
+
+## A Bit About Me
+
+- A coffee person, tea is okay too
+- Into anime -- Violet Evergarden current favourite
+- I like building things that are simple, useful, and easy to understand
